@@ -18,6 +18,7 @@ i write _safe_ rust btw
 - [mocha](https://github.com/ronakgh97/mocha): minimal desktop overlay showing system info like uptime, cpu, memory, disk, bandwidth tx/rx, keys pressed and mouse clicked.
 - [cbench](https://github.com/ronakgh97/cbench): micro-benchmarking tool for x86_64 cpus, using PI/BLAS and other mathematical computation.
 - [dup](https://github.com/ronakgh97/dup): highly optimized, unix-style duplicate file finder tool to resurrect your nvme.
+- [portable-gemm](https://github.com/ronakgh97/portable-gemm): portable gpu sgemm implementation wih an autotuner, using cuda and vulkan backend.
 - [missile-sim](https://github.com/ronakgh97/missile-sim): library simulates missile-target engagement scenarios using six different guidance laws. It is designed for use in games, simulations and research experiments.
 - [ghost-sync](https://github.com/ronakgh97/ghost-sync): composable async network rust library for [multiplayer integration](https://www.gabrielgambetta.com/client-server-game-architecture.html) in game dev `[archived]`.
 
