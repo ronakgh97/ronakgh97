@@ -12,6 +12,7 @@ i write _safe_ rust btw
 - [blas-rs](https://github.com/ronakgh97/blas-rs): [OpenBlas](https://github.com/OpenMathLib/OpenBLAS)/**Intel MKL** kernels implementation in rust for x86_64 arch only.
 - [mini-db](https://github.com/ronakgh97/mini-db): lightweight fast, tokio async based KV index with WAL-backend and sharding for durability and peak concurrency.
 - [onnx-rs](https://github.com/ronakgh97/onnx-rs): minimal onnx runtime for running fp32 precision models for CPUs only, written in pure rust and no ffi or c++.
+- [ember](https://github.com/ronakgh97/ember): minimal perf profiler like linux perf stats and record for x64 windows using ETW.
 - [parallelos](https://github.com/ronakgh97/parallelos): thread task scheduling library for HPC that implements mixture of known [scheduling algorithms](https://en.wikipedia.org/wiki/Category:Scheduling_algorithms).
 - [esrgan-rs](https://github.com/ronakgh97/esrgan-rs): pure rust implementation for original ESRGAN, uses AVX2 for x86_64 and portable SIMD for other arch.
 - [relay](https://github.com/ronakgh97/relay): simple super fast dumb duplex TCP server, who's purpose is to transfer and receive arbitrary data from one computer to another.
